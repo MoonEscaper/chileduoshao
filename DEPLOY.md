@@ -2,7 +2,26 @@
 
 这个项目是纯前端 PWA，构建后会生成 `dist` 静态目录。部署到 HTTPS 后，手机可以直接访问并“添加到主屏幕”。
 
-## 推荐方式：Vercel
+## 推荐方式：GitHub Pages
+
+这个仓库已经配置了 GitHub Actions。推送到 `main` 后会自动构建并发布到 GitHub Pages。
+
+首次启用：
+
+1. 打开 GitHub 仓库 `MoonEscaper/chileduoshao`。
+2. 进入 `Settings` -> `Pages`。
+3. 在 `Build and deployment` 中选择：
+   - Source: `GitHub Actions`
+4. 回到 `Actions` 页面，等待 `Deploy to GitHub Pages` 工作流完成。
+5. 发布地址通常是：
+
+```text
+https://moonescaper.github.io/chileduoshao/
+```
+
+手机打开这个 HTTPS 地址后，添加到主屏幕即可。
+
+## 备选方式：Vercel
 
 1. 把项目上传到 GitHub。
 2. 登录 Vercel，选择 `Add New Project`。
